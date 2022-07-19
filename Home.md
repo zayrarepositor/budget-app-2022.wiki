@@ -4,14 +4,18 @@ Welcome to the budget-app-2022 wiki!
 
 ☞ https://rad-pothos-ce687f.netlify.app/
 
-☑ Budget App was thought as a helper for expenses register and track. Set a budget and add, edit and delete expenses.
+☑ Budget App was thought as a helper for expenses register and track. Once you set a budget, you can create, edit, delete and filter the expenses.
 
-✎ Next update: database (sequelize) 
+☑ Auth0 login
 
 ☢ You could check out a video demo here ☞ https://youtu.be/E9mpdyUiKd8
 
-✉ Do you wanna contact me to give me respectfull opinions, suggestions, tips or just say "hello" ?? 
-☞ [[zayra.contacto@gmail.com](mailto:zayra.contacto@gmail.com)]
+✎ Next update: backend
+
+✉ Contact info:
+
+    linkedIn ☞ https://www.linkedin.com/in/zayra-velasco
+    mail ☞ zayra.contacto@gmail.com
 
 ☢ You could check out some snips here: 
 
