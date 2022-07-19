@@ -8,7 +8,7 @@ Welcome to the budget-app-2022 wiki!
 
 ✎ Next update: database (sequelize) 
 
-☢ You could check out a video demo here ☞ https://user-images.githubusercontent.com/95602965/179670809-8a8a0a3c-148f-4935-965c-292d4f0682a8.mp4
+☢ You could check out a video demo here ☞ https://youtu.be/E9mpdyUiKd8
 
 ✉ Do you wanna contact me to give me respectfull opinions, suggestions, tips or just say "hello" ?? 
 ☞ [[zayra.contacto@gmail.com](mailto:zayra.contacto@gmail.com)]
